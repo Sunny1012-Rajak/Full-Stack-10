@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event bubbling</title>
+</head>
+
+<body>
+    <h2>RICR Course Interaction Panel</h2>
+    <div id="gdp">
+        grandparent
+        <div id="pr">
+            parent
+            <button id="btn">child</button>
+        </div>
+    </div>
+    <!-- --------------------------------------- -->
+    <h2>RICR Student Activity Panel</h2>
+    <div id="dashboard">
+        <h2>Student Dashboard</h2>
+
+        <div id="course">
+            <h3>Course Section</h3>
+
+            <button id="btn1">View Course Details</button>
+
+        </div>
+    </div>
+    <!-- --------------------------------------- -->
+    <script src="script.js"></script>
+</body>
+
+</html>
