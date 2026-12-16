@@ -33,4 +33,10 @@ function fetchdata(d) {
 
     })
 }
-fetchdata(1).then(() => fetchdata(2)).then(() => fetchdata(3)).then(() => fetchdata(4)).catch("not found")
+fetchdata(1)
+.then(() => fetchdata(2))
+.then(() => fetchdata(3))
+.then(() => fetchdata(4))
+.catch(() => {
+    console.log("not found");
+})
