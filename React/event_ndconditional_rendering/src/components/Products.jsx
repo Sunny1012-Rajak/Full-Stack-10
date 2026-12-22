@@ -1,7 +1,5 @@
 const Products = (props) => {
-  // function Addtocard() {
-  //   props.selectproduct(props.pdtName);
-  // }
+  
   return (
     <>
        <div className="bg-white rounded-xl shadow-lg p-4 w-72">
