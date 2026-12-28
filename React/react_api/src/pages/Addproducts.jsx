@@ -70,12 +70,12 @@ const AddProduct = () => {
 
   return (
     <>
-      <div className="h-[85vh] flex justify-center items-center">
+      <div className="h-[85vh] flex justify-center items-center ">
         <form
-          className="rounded border shadow flex flex-col p-3 w-xl gap-4 "
+          className="rounded border-2 shadow  shadow-gray-500 flex flex-col p-3 w-xl gap-4 bg-blue-50"
           onSubmit={handleSaveProduct}
         >
-          <caption>Add New Product</caption>
+          <caption className="text-2xl">Add New Product</caption>
           <div className="flex flex-col">
             <input
               type="number"
@@ -83,7 +83,7 @@ const AddProduct = () => {
               placeholder="Product ID"
               value={product.id}
               onChange={handleChange}
-              className="border border-gray-400 p-2 rounded focus:outline-green-400 "
+              className="border border-gray-400 p-2 rounded focus:outline-blue-400 "
               required
             />
             {error.id && (
@@ -97,7 +97,7 @@ const AddProduct = () => {
               placeholder="Product title"
               value={product.title}
               onChange={handleChange}
-              className="border border-gray-400 p-2 rounded focus:outline-green-400 "
+              className="border border-gray-400 p-2 rounded focus:outline-blue-400 "
               required
             />
             {error.title && (
@@ -111,7 +111,7 @@ const AddProduct = () => {
             placeholder="Price (in Dollars)"
             value={product.price}
             onChange={handleChange}
-            className="border border-gray-400 p-2 rounded focus:outline-green-400 "
+            className="border border-gray-400 p-2 rounded focus:outline-blue-400 "
             required
           />
           <textarea
@@ -119,7 +119,7 @@ const AddProduct = () => {
             placeholder="Product Description"
             value={product.description}
             onChange={handleChange}
-            className="border border-gray-400 p-2 rounded focus:outline-green-400 "
+            className="border border-gray-400 p-2 rounded focus:outline-blue-400 "
             required
           />
           <input
@@ -128,7 +128,7 @@ const AddProduct = () => {
             placeholder="Product Category"
             value={product.category}
             onChange={handleChange}
-            className="border border-gray-400 p-2 rounded focus:outline-green-400 "
+            className="border border-gray-400 p-2 rounded focus:outline-blue-400 "
             required
           />
           <input
@@ -137,7 +137,7 @@ const AddProduct = () => {
             placeholder="Product Image URL"
             value={product.image}
             onChange={handleChange}
-            className="border border-gray-400 p-2 rounded focus:outline-green-400 "
+            className="border border-gray-400 p-2 rounded focus:outline-blue-400 "
             required
           />
           <div className="flex justify-between">
@@ -150,7 +150,7 @@ const AddProduct = () => {
             </button>
             <button
               type="submit"
-              className="bg-green-300 py-3 px-5 rounded hover:bg-green-400 disabled:cursor-not-allowed"
+              className="bg-blue-300 py-3 px-5 rounded hover:bg-blue-400 disabled:cursor-not-allowed"
               disabled={loading}
             >
               {loading ? "Saving" : "Save Product"}

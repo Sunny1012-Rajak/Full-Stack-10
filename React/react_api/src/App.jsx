@@ -3,6 +3,8 @@ import Header from "./components/Header";
 import Home from "./pages/Home";
 import Products from "./pages/Products";
 import Addproducts from "./pages/Addproducts";
+import Footer from "./components/Footer";
+import ProductDetails from "./components/products/ProductDetails";
 
 
 const App = () => {
@@ -14,7 +16,9 @@ const App = () => {
         <Route path="/" element={<Home />}/>
         <Route path="/Products" element={<Products />}/>
         <Route path="/AddProduct" element={<Addproducts />}/>
+        <Route path="/productDetails/:id" element={<ProductDetails />} />
       </Routes>
+      <Footer />
     </BrowserRouter>
     </>
   )
