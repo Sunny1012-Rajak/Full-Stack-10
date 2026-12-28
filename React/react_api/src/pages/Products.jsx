@@ -45,10 +45,17 @@ const Products = () => {
                 </div>
             ) : Products.length >= 0 ?
                 (
-                    <div className="w-full h-[90vh] grid grid-cols-3 gap-5">
+                    <div className="w-full grid grid-cols-4 gap-4 bg-gray-100 ">
                         {Products.map((item, idx) => (
-                            <div key={idx} className="border rounded shadow p-3">
-                                {item.title}
+                            <div key={idx} className=" container h-[50vh] rounded shadow p-2 bg-white shadow-gray-700  justify-end text-center mt-5">
+                                <div>
+                                    <img src={item.image} alt="image"
+                                        className="w-full h-full object-contain " />
+                                </div>
+                                <div>
+                                    {item.title}
+                                </div>
+
                             </div>
                         ))}
                     </div>
